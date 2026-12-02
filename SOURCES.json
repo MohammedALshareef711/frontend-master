@@ -6,12 +6,18 @@
     "url": "https://github.com/anthropics/skills",
     "repository": "https://github.com/anthropics/skills.git",
     "paths": [
-      "skills/frontend-design"
+      "skills/frontend-design",
+      "skills/brand-guidelines",
+      "skills/canvas-design",
+      "skills/theme-factory",
+      "skills/web-artifacts-builder",
+      "skills/webapp-testing"
     ],
-    "status": "PENDING",
-    "license": "UNVERIFIED",
-    "commit": null,
-    "notes": "Verify official documentation, terms and compatibility before installation."
+    "status": "PINNED_SUBMODULE",
+    "license": "Apache-2.0 for frontend-design",
+    "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "notes": "Original repository referenced by immutable commit; initialize submodule to download. No blanket license or runtime approval.",
+    "checkoutPath": "vendor/anthropic-frontend-design"
   },
   {
     "id": "ui-ux-pro-max",
@@ -19,11 +25,19 @@
     "name": "UI UX Pro Max",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-    "paths": [],
-    "status": "PENDING",
-    "license": "UNVERIFIED",
-    "commit": null,
-    "notes": "Verify official documentation, terms and compatibility before installation."
+    "paths": [
+      ".claude/skills/ui-ux-pro-max",
+      ".claude/skills/banner-design",
+      ".claude/skills/brand",
+      ".claude/skills/design-system",
+      ".claude/skills/design",
+      ".claude/skills/ui-styling"
+    ],
+    "status": "PINNED_SUBMODULE",
+    "license": "MIT root; data and embedded assets require separate review",
+    "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
+    "notes": "Original repository referenced by immutable commit; initialize submodule to download. No blanket license or runtime approval.",
+    "checkoutPath": "vendor/ui-ux-pro-max"
   },
   {
     "id": "openai-frontend-app-builder",
@@ -32,12 +46,14 @@
     "url": "https://github.com/openai/plugins",
     "repository": "https://github.com/openai/plugins.git",
     "paths": [
-      "plugins/build-web-apps"
+      "plugins/build-web-apps/skills",
+      "plugins/build-web-data-visualization/skills"
     ],
-    "status": "PENDING",
-    "license": "UNVERIFIED",
-    "commit": null,
-    "notes": "Verify official documentation, terms and compatibility before installation."
+    "status": "PINNED_SUBMODULE",
+    "license": "No root LICENSE found; review plugin-specific terms before copying",
+    "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+    "notes": "Original repository referenced by immutable commit; initialize submodule to download. No blanket license or runtime approval.",
+    "checkoutPath": "vendor/openai-frontend-app-builder"
   },
   {
     "id": "impeccable",
@@ -45,11 +61,14 @@
     "name": "Impeccable",
     "url": "https://github.com/pbakaus/impeccable",
     "repository": "https://github.com/pbakaus/impeccable.git",
-    "paths": [],
-    "status": "PENDING",
-    "license": "UNVERIFIED",
-    "commit": null,
-    "notes": "Verify official documentation, terms and compatibility before installation."
+    "paths": [
+      ".agents/skills/impeccable"
+    ],
+    "status": "PINNED_SUBMODULE",
+    "license": "Apache-2.0 root; NOTICE and bundled code review required",
+    "commit": "f91e91d40435271cd974072f023ec3240720bda0",
+    "notes": "Original repository referenced by immutable commit; initialize submodule to download. No blanket license or runtime approval.",
+    "checkoutPath": "vendor/impeccable"
   },
   {
     "id": "vercel-agent-skills",
@@ -57,11 +76,19 @@
     "name": "Vercel Agent Skills",
     "url": "https://github.com/vercel-labs/agent-skills",
     "repository": "https://github.com/vercel-labs/agent-skills.git",
-    "paths": [],
-    "status": "PENDING",
-    "license": "UNVERIFIED",
-    "commit": null,
-    "notes": "Verify official documentation, terms and compatibility before installation."
+    "paths": [
+      "skills/composition-patterns",
+      "skills/react-best-practices",
+      "skills/react-view-transitions",
+      "skills/web-design-guidelines",
+      "skills/vercel-optimize",
+      "skills/react-native-skills"
+    ],
+    "status": "PINNED_SUBMODULE",
+    "license": "No root LICENSE found; inspect individual terms",
+    "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+    "notes": "Original repository referenced by immutable commit; initialize submodule to download. No blanket license or runtime approval.",
+    "checkoutPath": "vendor/vercel-agent-skills"
   },
   {
     "id": "emil-design-engineering",
@@ -69,11 +96,30 @@
     "name": "Emil Design Engineering",
     "url": "https://github.com/emilkowalski/skills",
     "repository": "https://github.com/emilkowalski/skills.git",
-    "paths": [],
-    "status": "PENDING",
-    "license": "UNVERIFIED",
-    "commit": null,
-    "notes": "Verify official documentation, terms and compatibility before installation."
+    "paths": [
+      "skills/animate",
+      "skills/animation-performance",
+      "skills/animation-vocabulary",
+      "skills/apple-design",
+      "skills/ask-sonner",
+      "skills/break-ui",
+      "skills/choreograph",
+      "skills/emil-design-eng",
+      "skills/find-animation-opportunities",
+      "skills/fix-layout-shift",
+      "skills/gestures",
+      "skills/improve-animations",
+      "skills/learn-taste",
+      "skills/pick-ui-library",
+      "skills/prototype",
+      "skills/remove-animations",
+      "skills/review-animations"
+    ],
+    "status": "PINNED_SUBMODULE",
+    "license": "MIT root; preserve attribution",
+    "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "notes": "Original repository referenced by immutable commit; initialize submodule to download. No blanket license or runtime approval.",
+    "checkoutPath": "vendor/emil-design-engineering"
   },
   {
     "id": "openai-skills",
@@ -81,11 +127,22 @@
     "name": "OpenAI Skills",
     "url": "https://github.com/openai/skills",
     "repository": "https://github.com/openai/skills.git",
-    "paths": [],
-    "status": "PENDING",
-    "license": "UNVERIFIED",
-    "commit": null,
-    "notes": "Verify official documentation, terms and compatibility before installation."
+    "paths": [
+      "skills/.curated/playwright",
+      "skills/.curated/playwright-interactive",
+      "skills/.curated/screenshot",
+      "skills/.curated/figma",
+      "skills/.curated/figma-implement-design",
+      "skills/.curated/figma-generate-design",
+      "skills/.curated/figma-generate-library",
+      "skills/.curated/figma-create-design-system-rules",
+      "skills/.system/imagegen"
+    ],
+    "status": "PINNED_SUBMODULE",
+    "license": "Apache-2.0 confirmed for playwright; other skills individually licensed",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "notes": "Original repository referenced by immutable commit; initialize submodule to download. No blanket license or runtime approval.",
+    "checkoutPath": "vendor/openai-skills"
   },
   {
     "id": "shadcn-ui",

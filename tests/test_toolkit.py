@@ -19,7 +19,7 @@ class ToolkitTests(unittest.TestCase):
   sources=json.loads((ROOT/'SOURCES.json').read_text());self.assertEqual(len(sources),64)
   self.assertEqual(sum(s['category']=='skills' for s in sources),7)
   self.assertEqual(sum(s['category']=='mcp' for s in sources),6)
-  self.assertTrue(all(s['status'] in ('DOCUMENTED','PENDING') for s in sources))
+  self.assertTrue(all(s['status'] in ('DOCUMENTED','PENDING','PINNED_SUBMODULE') for s in sources))
  def test_serve(self):
   proc=subprocess.Popen([sys.executable,'scripts/toolkit.py','serve','--port','8767'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
   try:

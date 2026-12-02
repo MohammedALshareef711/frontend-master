@@ -1,0 +1,27 @@
+[submodule "anthropic-frontend-design"]
+	path = vendor/anthropic-frontend-design
+	url = https://github.com/anthropics/skills.git
+
+[submodule "ui-ux-pro-max"]
+	path = vendor/ui-ux-pro-max
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+
+[submodule "openai-frontend-app-builder"]
+	path = vendor/openai-frontend-app-builder
+	url = https://github.com/openai/plugins.git
+
+[submodule "impeccable"]
+	path = vendor/impeccable
+	url = https://github.com/pbakaus/impeccable.git
+
+[submodule "vercel-agent-skills"]
+	path = vendor/vercel-agent-skills
+	url = https://github.com/vercel-labs/agent-skills.git
+
+[submodule "emil-design-engineering"]
+	path = vendor/emil-design-engineering
+	url = https://github.com/emilkowalski/skills.git
+
+[submodule "openai-skills"]
+	path = vendor/openai-skills
+	url = https://github.com/openai/skills.git
