@@ -1,0 +1,695 @@
+[
+  {
+    "name": "accessibility-engineering",
+    "description": "Build accessible interactions. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/accessibility-engineering/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/ARIA/apg/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "admin-panel-design",
+    "description": "Create efficient administration workflows. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/admin-panel-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/ARIA/apg/patterns/table/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "advanced-animations",
+    "description": "Implement complex motion safely. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/advanced-animations/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "ai-chat-interface-design",
+    "description": "Build robust conversational UI. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/ai-chat-interface-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/API/ReadableStream",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "animation-performance",
+    "description": "Measure animation runtime. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/animation-performance/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/articles/animations-guide",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "anti-generic-ai-design",
+    "description": "Avoid generic generated visual patterns. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/anti-generic-ai-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.awwwards.com/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "api-integration",
+    "description": "Integrate reliable network requests. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/api-integration/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "arabic-rtl-design",
+    "description": "Design native Arabic right-to-left interfaces. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/arabic-rtl-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/International/questions/qa-html-dir",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "arabic-typography",
+    "description": "Choose readable Arabic typography. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/arabic-typography/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://fonts.google.com/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "art-direction",
+    "description": "Direct imagery and visual composition. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/art-direction/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/tutorials/images/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "bidirectional-layout",
+    "description": "Handle mixed direction content. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/bidirectional-layout/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/International/questions/qa-bidi-unicode-controls",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "browser-compatibility",
+    "description": "Handle browser support explicitly. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/browser-compatibility/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "browser-testing",
+    "description": "Verify behavior across browser engines. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/browser-testing/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://playwright.dev/docs/browsers",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "bundle-optimization",
+    "description": "Reduce shipped JavaScript responsibly. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/bundle-optimization/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/learn/performance/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "color-system-design",
+    "description": "Design semantic accessible colors. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/color-system-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "component-architecture",
+    "description": "Design stable component APIs. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/component-architecture/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://react.dev/learn/thinking-in-react",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "component-testing",
+    "description": "Test component behavior in isolation. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/component-testing/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://testing-library.com/docs/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "creative-direction",
+    "description": "Define a visual concept and rationale. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/creative-direction/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.awwwards.com/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "css-architecture",
+    "description": "Structure scalable CSS. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/css-architecture/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/@layer",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "dashboard-design",
+    "description": "Build task-oriented analytical dashboards. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/dashboard-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/dashboard-design/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "data-visualization",
+    "description": "Communicate data accurately. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/data-visualization/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/tutorials/images/complex/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "design-critique",
+    "description": "Review a design with actionable evidence. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/design-critique/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "design-system-architect",
+    "description": "Build a maintainable design system. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/design-system-architect/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.designtokens.org/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "design-system-audit",
+    "description": "Detect divergence from shared design system. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/design-system-audit/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.designtokens.org/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "design-token-engineering",
+    "description": "Implement portable design tokens. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/design-token-engineering/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.designtokens.org/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "ecommerce-design",
+    "description": "Design transparent shopping and checkout. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/ecommerce-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/tutorials/forms/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "empty-state-design",
+    "description": "Help users when data is absent. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/empty-state-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/empty-state-interface-design/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "error-state-design",
+    "description": "Enable recovery from failures. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/error-state-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "form-design",
+    "description": "Build accessible forms and validation. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/form-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/tutorials/forms/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "frontend-design-master",
+    "description": "Design a cohesive interface from a product brief. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/frontend-design-master/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "frontend-final-acceptance",
+    "description": "Decide whether a frontend release is ready. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/frontend-final-acceptance/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/TR/WCAG22/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "frontend-performance",
+    "description": "Optimize measured bottlenecks. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/frontend-performance/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/vitals/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "frontend-security",
+    "description": "Protect client-side trust boundaries. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/frontend-security/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://cheatsheetseries.owasp.org/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "gesture-design",
+    "description": "Support pointer gestures with alternatives. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/gesture-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "iconography-and-illustration",
+    "description": "Use consistent meaningful icons and imagery. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/iconography-and-illustration/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/tutorials/images/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "information-architecture",
+    "description": "Create understandable navigation taxonomy. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/information-architecture/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/information-architecture-ia/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "interaction-design",
+    "description": "Specify behavior and feedback. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/interaction-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/ARIA/apg/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "internationalization-testing",
+    "description": "Verify language and direction changes. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/internationalization-testing/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/International/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "landing-page-design",
+    "description": "Create persuasive accessible landing pages. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/landing-page-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/learn/design/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "layout-and-composition",
+    "description": "Organize content with grid and whitespace. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/layout-and-composition/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "lighthouse-audit",
+    "description": "Measure lab quality reproducibly. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/lighthouse-audit/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.chrome.com/docs/lighthouse/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "loading-state-design",
+    "description": "Keep loading states stable and informative. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/loading-state-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "localization-engineering",
+    "description": "Implement locale-aware formatting. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/localization-engineering/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "micro-interactions",
+    "description": "Refine small feedback interactions. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/micro-interactions/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://animations.dev/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "mobile-first-design",
+    "description": "Prioritize touch and narrow screens. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/mobile-first-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/learn/design/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "motion-design",
+    "description": "Design purposeful motion. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/motion-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://motion.dev/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "multilingual-interface-design",
+    "description": "Design interfaces across languages. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/multilingual-interface-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/International/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "navigation-design",
+    "description": "Build responsive navigation. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/navigation-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "nextjs-architecture",
+    "description": "Design Next.js server/client boundaries. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/nextjs-architecture/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://nextjs.org/docs",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "onboarding-design",
+    "description": "Guide first successful task. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/onboarding-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/onboarding/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "page-transitions",
+    "description": "Animate navigation without breaking history. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/page-transitions/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "performance-audit",
+    "description": "Investigate performance regression. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/performance-audit/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/vitals/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "playwright-testing",
+    "description": "Automate critical user flows. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/playwright-testing/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://playwright.dev/docs/intro",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "premium-interface-design",
+    "description": "Refine a high-quality product surface. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/premium-interface-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/aesthetic-usability-effect/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "production-readiness",
+    "description": "Gate release on evidence. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/production-readiness/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/learn/performance/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "react-architecture",
+    "description": "Organize React components and state. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/react-architecture/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://react.dev/learn",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "reduced-motion-accessibility",
+    "description": "Respect reduced motion preferences. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/reduced-motion-accessibility/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "responsive-design",
+    "description": "Adapt layout to available space. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/responsive-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/learn/design/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "responsive-testing",
+    "description": "Verify layout across widths. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/responsive-testing/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://playwright.dev/docs/emulation",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "reusable-component-design",
+    "description": "Generalize only proven component patterns. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/reusable-component-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://storybook.js.org/docs",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "saas-product-design",
+    "description": "Design multi-role SaaS workflows. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/saas-product-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/ARIA/apg/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "senior-frontend-engineering",
+    "description": "Make maintainable frontend architecture decisions. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/senior-frontend-engineering/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://web.dev/learn/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "state-management",
+    "description": "Choose appropriate state ownership. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/state-management/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://react.dev/learn/managing-state",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "tailwind-engineering",
+    "description": "Use Tailwind with semantic tokens. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/tailwind-engineering/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://tailwindcss.com/docs",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "typescript-best-practices",
+    "description": "Use sound TypeScript types. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/typescript-best-practices/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.typescriptlang.org/docs/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "typography-master",
+    "description": "Establish readable typographic hierarchy. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/typography-master/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/font",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "ui-quality-audit",
+    "description": "Review interface against task and visual system. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/ui-quality-audit/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "ui-ux-research",
+    "description": "Investigate user needs without fabricating findings. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/ui-ux-research/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/which-ux-research-methods/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "usability-engineering",
+    "description": "Measure task completion and reduce friction. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/usability-engineering/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/usability-101-introduction-to-usability/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "user-journey-design",
+    "description": "Map user goals and failure paths. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/user-journey-design/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/journey-mapping-101/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "visual-hierarchy",
+    "description": "Clarify visual priority. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/visual-hierarchy/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "visual-identity",
+    "description": "Create recognizable product identity. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/visual-identity/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "visual-polish",
+    "description": "Fix visual inconsistencies before shipping. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/visual-polish/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://playwright.dev/docs/test-snapshots",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "visual-testing",
+    "description": "Detect unintended screenshot changes. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/visual-testing/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://playwright.dev/docs/test-snapshots",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "wcag-audit",
+    "description": "Evaluate against WCAG 2.2 AA. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/wcag-audit/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://www.w3.org/TR/WCAG22/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "frontend-master-orchestrator",
+    "description": "Route frontend tasks to minimal specialist skills. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/frontend-master-orchestrator/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://agentskills.io/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  },
+  {
+    "name": "skill-conflict-resolver",
+    "description": "Resolve conflicting instructions between specialist skills. Activate when this capability is required by the current frontend task.",
+    "path": ".agents/skills/skill-conflict-resolver/SKILL.md",
+    "source": "original",
+    "status": "CREATED",
+    "reference": "https://agentskills.io/",
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+  }
+]
