@@ -6,7 +6,8 @@ const routes=["dashboard","saas","chat","arabic","creative","shop","tokens","reg
 const browser=await chromium.launch();
 const results=[];
 try{
-  const page=await browser.newPage({viewport:{width:1280,height:900}});
+  const context=await browser.newContext({viewport:{width:1280,height:900}});
+  const page=await context.newPage();
   for(const route of routes){
     await page.goto(base+"#"+route);
     if(route==="registry")await page.locator("#results tr").first().waitFor();

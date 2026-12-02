@@ -1,7 +1,39 @@
 {
-  "run": 46997609053,
-  "status": "6_OF_7_PROFILES_PASSED",
+  "runs": [
+    46998020170,
+    46998238588
+  ],
+  "status": "7_OF_7_PROFILES_PASSED",
   "profiles": {
+    "ui": {
+      "dependencies": {
+        "react": "19.3.1",
+        "react-dom": "19.3.1",
+        "@radix-ui/react-dialog": "1.3.1",
+        "@base-ui/react": "1.9.0",
+        "react-aria-components": "1.23.0",
+        "lucide-react": "1.86.0",
+        "@tabler/icons-react": "3.55.0",
+        "react-hook-form": "7.92.0",
+        "zod": "4.6.7",
+        "@hookform/resolvers": "7.0.10"
+      },
+      "devDependencies": {
+        "vite": "7.3.8",
+        "@vitejs/plugin-react": "5.2.0",
+        "typescript": "5.9.3",
+        "@types/react": "19.3.3",
+        "@types/react-dom": "19.3.0",
+        "tailwindcss": "4.3.5",
+        "@tailwindcss/vite": "4.3.5",
+        "vitest": "4.1.12",
+        "@testing-library/react": "16.3.3",
+        "@testing-library/dom": "10.4.2",
+        "jsdom": "27.4.0",
+        "@types/node": "22.20.7"
+      },
+      "verification": "CI_VERIFICATION_PASSED"
+    },
     "data": {
       "dependencies": {
         "@tanstack/react-query": "5.108.4",
