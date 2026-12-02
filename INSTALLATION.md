@@ -1,3 +1,5 @@
 # Installation
 
 Clone: `git clone --recurse-submodules https://github.com/MohammedALshareef711/frontend-master.git` (private repo will require account access). For an existing checkout use `git submodule update --init`. Run `python scripts/vendor.py verify`, `python scripts/toolkit.py validate`, `python tests/test_toolkit.py`, then `python scripts/toolkit.py serve`. Open http://127.0.0.1:8765/showcases/. Copy custom skills with `python scripts/toolkit.py install-into-project /path/to/project`. For external skills, review pinned originals and use official installation; never run unreviewed vendor scripts. Library labs: `node scripts/libraries.mjs install all` then `node scripts/libraries.mjs verify all`. Review package locks and licenses. MCP example: `config/mcp/antigravity.example.json`, disabled by default. See `libraries/README.md` and `docs/UPSTREAM_REVIEW.md`.
+
+Run `python scripts/bootstrap.py --target /path/to/project` for originals plus reviewed Anthropic snapshot. See `docs/UPSTREAM_REVIEW.md` for per-skill external activation. `python scripts/bootstrap.py --upstream --libraries` downloads sources and packages after explicit request.

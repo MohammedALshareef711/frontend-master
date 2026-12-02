@@ -1,12 +1,15 @@
 # frontend-master
 
-Frontend engineering toolkit for AI coding agents, focused on Antigravity. Includes 77 original skills, 64 cataloged resources, semantic tokens, local showcase lab and validation scripts. This GitHub version is reconstructed from the local starter and is not a byte-identical ZIP upload.
+Professional frontend engineering toolkit for AI coding agents, focused on Antigravity. 77 original skills, seven pinned upstream repositories, 64 catalog entries, the original Anthropic frontend-design snapshot, local interface lab, isolated React and Next.js demos, and CI verification.
 
 ## Quick start
-- `python scripts/toolkit.py validate`
-- `python tests/test_toolkit.py`
-- `python scripts/toolkit.py serve` (http://127.0.0.1:8765/showcases/)
-- `python scripts/toolkit.py install-into-project /path/to/project` (non-overwriting)
-- `python scripts/toolkit.py fetch-all` (network; stages for review only)
 
-Read [README.ar.md](README.ar.md), [AGENTS.md](AGENTS.md), [INSTALLATION.md](INSTALLATION.md), [EXECUTION_PROGRESS.md](EXECUTION_PROGRESS.md). External tools are cataloged, not installed. Repository temporarily public by owner request; no public license granted for original material.
+```bash
+git clone --recurse-submodules https://github.com/MohammedALshareef711/frontend-master.git
+cd frontend-master
+python scripts/bootstrap.py --upstream --libraries
+python scripts/bootstrap.py --target /path/to/your-project
+python scripts/toolkit.py serve
+```
+
+See [Arabic guide](docs/GETTING_STARTED.ar.md), [AGENTS.md](AGENTS.md), [library labs](libraries/README.md), [MCP configuration](config/mcp/README.md), [upstream review](docs/UPSTREAM_REVIEW.md), [execution progress](EXECUTION_PROGRESS.md) and [CI runs](https://github.com/MohammedALshareef711/frontend-master/actions). The 77 custom skills are active-layout files; external sources are pinned and downloaded by submodule checkout, not automatically activated. Third-party registry components and authenticated services require source-specific approval. Repository is temporarily public per owner direction. No public license is granted for original work.

@@ -1,0 +1,9 @@
+{
+  "source": "source-id",
+  "commit": "exact-verified-sha",
+  "path": "path/to/skill",
+  "license": "reviewed license identifier",
+  "reviewer": "reviewer identity",
+  "approved_for_local_activation": false,
+  "reviewNotes": "Review complete source folder, license, dependencies, scripts, network and tool permissions. Set true only after review."
+}
