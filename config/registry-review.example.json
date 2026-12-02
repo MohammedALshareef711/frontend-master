@@ -1,0 +1,8 @@
+{
+  "component": "button",
+  "source": "https://ui.shadcn.com/docs/components/button",
+  "license": "MIT",
+  "reviewer": "reviewer",
+  "approved": false,
+  "notes": "Review source, dependency, applicable license and overwrite behavior before installing into a target app."
+}

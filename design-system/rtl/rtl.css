@@ -1,0 +1,7 @@
+[dir=rtl]{text-align:start}
+[dir=rtl] .directional-icon{transform:scaleX(-1)}
+[dir=rtl] .direction-neutral{transform:none}
+.flow-stack{display:grid;gap:var(--space,16px);padding-inline:var(--space,16px)}
+.bidi-id{unicode-bidi:isolate;direction:ltr;display:inline-block}
+.scroll-region{max-inline-size:100%;overflow-x:auto}
+:lang(ar) h1,:lang(ar) h2,:lang(ar) h3{letter-spacing:normal}

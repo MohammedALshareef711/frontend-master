@@ -23,6 +23,7 @@ jobs:
       - run: python -m compileall -q scripts tests
       - run: node --check showcases/lab.js
       - run: python scripts/check_integrity.py
+      - run: python scripts/validate_design.py
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 20

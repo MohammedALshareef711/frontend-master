@@ -13,3 +13,7 @@ Registry components are source files, not universal npm packages. Use a disposab
 | Tremor Raw | https://www.tremor.so/docs/getting-started/installation | copy approved free component following its official page |
 
 After configuring the registry and installing an exact reviewed shadcn CLI version, run `npx shadcn@VERSION add COMPONENT`. Review diffs and install only selected components. The examples are not claimed installed or license-cleared. Do not use generic unpinned commands in unattended CI.
+
+## Review and install
+
+Use `config/registry-review.example.json` as a template. `node scripts/registry.mjs view /path/to/app REVIEW.json` previews an item using the installed, pinned shadcn CLI. `node scripts/registry.mjs add /path/to/app REVIEW.json` requires explicit approval, source/license and reviewer, does not force overwrite and refuses the toolkit root. Provider namespaces must already be configured in the target app; follow the component-specific official setup. The tool does not bypass licensing or authentication. Review every dependency and resulting diff. Registry sources that prohibit redistribution are never bundled in this toolkit.

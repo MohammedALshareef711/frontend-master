@@ -1,0 +1,3 @@
+# Typography
+
+Arabic font references from Google Fonts (verify each individual license before installing): IBM Plex Sans Arabic, Noto Sans Arabic, Tajawal, Cairo, Alexandria, Readex Pro and Almarai. See https://fonts.google.com/. Font files are not bundled. Choose by real Arabic readability, diacritics, numerals, glyph coverage and shaping. Prefer self-hosted approved fonts within the destination project, subset only after checking license and script coverage. Set `lang` and `dir` at document root; avoid letter-spacing on Arabic. Use unitless line height around 1.6–1.8 for Arabic body copy, test mixed scripts and 200% zoom.
