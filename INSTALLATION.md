@@ -1,0 +1,3 @@
+# Installation
+
+Requires Python 3.10+, and Git for staging external sources. Run `python scripts/toolkit.py validate`, `python tests/test_toolkit.py`, `python scripts/toolkit.py serve` and open http://127.0.0.1:8765/showcases/. To copy original skills into a project: `python scripts/toolkit.py install-into-project /path/to/project`. Existing files are preserved. `python scripts/toolkit.py fetch-all` stages external repositories without executing their scripts. Review licenses and exact SHAs before promotion. Install Playwright using official docs; run `python tests/browser_test.py`. MCP file is an inventory, not an executable config.

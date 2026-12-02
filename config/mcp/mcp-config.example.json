@@ -1,0 +1,35 @@
+{
+  "description": "Neutral inventory only; consult client-specific setup. No credentials.",
+  "servers": [
+    {
+      "name": "Figma MCP",
+      "documentation": "https://developers.figma.com/docs/figma-mcp-server/",
+      "status": "DOCUMENTED"
+    },
+    {
+      "name": "Playwright MCP",
+      "documentation": "https://github.com/microsoft/playwright-mcp",
+      "status": "DOCUMENTED"
+    },
+    {
+      "name": "Chrome DevTools MCP",
+      "documentation": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "status": "DOCUMENTED"
+    },
+    {
+      "name": "shadcn MCP",
+      "documentation": "https://ui.shadcn.com/docs/mcp",
+      "status": "DOCUMENTED"
+    },
+    {
+      "name": "Context7",
+      "documentation": "https://github.com/upstash/context7",
+      "status": "DOCUMENTED"
+    },
+    {
+      "name": "GitHub MCP",
+      "documentation": "https://github.com/github/github-mcp-server",
+      "status": "DOCUMENTED"
+    }
+  ]
+}

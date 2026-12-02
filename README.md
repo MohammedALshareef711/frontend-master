@@ -1,8 +1,12 @@
 # frontend-master
 
-Frontend engineering toolkit for AI coding agents, initially focused on Antigravity. 77 original skills and a 64-source catalog. This commit reconstructs the skills and resource catalog from the local starter; it is not a byte-for-byte copy of the complete local ZIP.
+Frontend engineering toolkit for AI coding agents, focused on Antigravity. Includes 77 original skills, 64 cataloged resources, semantic tokens, local showcase lab and validation scripts. This GitHub version is reconstructed from the local starter and is not a byte-identical ZIP upload.
 
-## Start
-Read [AGENTS.md](AGENTS.md), choose `frontend-master-orchestrator`, and use the [skill registry](SKILLS_REGISTRY.json). See [sources](SOURCES.json) and [execution status](EXECUTION_PROGRESS.md).
+## Quick start
+- `python scripts/toolkit.py validate`
+- `python tests/test_toolkit.py`
+- `python scripts/toolkit.py serve` (http://127.0.0.1:8765/showcases/)
+- `python scripts/toolkit.py install-into-project /path/to/project` (non-overwriting)
+- `python scripts/toolkit.py fetch-all` (network; stages for review only)
 
-Third-party skills are pending review and installation. This repository is temporarily public at the owner's direction. No public license is granted for original content; third-party material retains its own terms.
+Read [README.ar.md](README.ar.md), [AGENTS.md](AGENTS.md), [INSTALLATION.md](INSTALLATION.md), [EXECUTION_PROGRESS.md](EXECUTION_PROGRESS.md). External tools are cataloged, not installed. Repository temporarily public by owner request; no public license granted for original material.

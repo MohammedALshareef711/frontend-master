@@ -6,7 +6,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/ARIA/apg/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "admin-panel-design",
@@ -15,7 +16,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/ARIA/apg/patterns/table/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "advanced-animations",
@@ -24,7 +26,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "motion"
   },
   {
     "name": "ai-chat-interface-design",
@@ -33,7 +36,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/API/ReadableStream",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "animation-performance",
@@ -42,7 +46,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/articles/animations-guide",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "motion"
   },
   {
     "name": "anti-generic-ai-design",
@@ -51,7 +56,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.awwwards.com/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "api-integration",
@@ -60,7 +66,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "arabic-rtl-design",
@@ -69,7 +76,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/International/questions/qa-html-dir",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "rtl"
   },
   {
     "name": "arabic-typography",
@@ -78,7 +86,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://fonts.google.com/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "rtl"
   },
   {
     "name": "art-direction",
@@ -87,7 +96,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/tutorials/images/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "bidirectional-layout",
@@ -96,7 +106,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/International/questions/qa-bidi-unicode-controls",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "rtl"
   },
   {
     "name": "browser-compatibility",
@@ -105,7 +116,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "browser-testing",
@@ -114,7 +126,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://playwright.dev/docs/browsers",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "bundle-optimization",
@@ -123,7 +136,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/learn/performance/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "color-system-design",
@@ -132,7 +146,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "component-architecture",
@@ -141,7 +156,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://react.dev/learn/thinking-in-react",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "component-testing",
@@ -150,7 +166,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://testing-library.com/docs/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "creative-direction",
@@ -159,7 +176,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.awwwards.com/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "css-architecture",
@@ -168,7 +186,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/@layer",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "dashboard-design",
@@ -177,7 +196,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/dashboard-design/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "data-visualization",
@@ -186,7 +206,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/tutorials/images/complex/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "design-critique",
@@ -195,7 +216,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/ten-usability-heuristics/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "design-system-architect",
@@ -204,7 +226,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.designtokens.org/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "design-system-audit",
@@ -213,7 +236,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.designtokens.org/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "design-token-engineering",
@@ -222,7 +246,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.designtokens.org/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "ecommerce-design",
@@ -231,7 +256,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/tutorials/forms/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "empty-state-design",
@@ -240,7 +266,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/empty-state-interface-design/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "error-state-design",
@@ -249,7 +276,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "form-design",
@@ -258,7 +286,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/tutorials/forms/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "frontend-design-master",
@@ -267,7 +296,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "frontend-final-acceptance",
@@ -276,7 +306,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/TR/WCAG22/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "frontend-performance",
@@ -285,7 +316,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/vitals/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "frontend-security",
@@ -294,7 +326,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://cheatsheetseries.owasp.org/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "gesture-design",
@@ -303,7 +336,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "motion"
   },
   {
     "name": "iconography-and-illustration",
@@ -312,7 +346,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/tutorials/images/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "information-architecture",
@@ -321,7 +356,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/information-architecture-ia/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "interaction-design",
@@ -330,7 +366,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/ARIA/apg/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "internationalization-testing",
@@ -339,7 +376,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/International/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "rtl"
   },
   {
     "name": "landing-page-design",
@@ -348,7 +386,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/learn/design/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "layout-and-composition",
@@ -357,7 +396,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "lighthouse-audit",
@@ -366,7 +406,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.chrome.com/docs/lighthouse/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "loading-state-design",
@@ -375,7 +416,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "localization-engineering",
@@ -384,7 +426,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "rtl"
   },
   {
     "name": "micro-interactions",
@@ -393,7 +436,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://animations.dev/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "motion"
   },
   {
     "name": "mobile-first-design",
@@ -402,7 +446,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/learn/design/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "motion-design",
@@ -411,7 +456,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://motion.dev/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "motion"
   },
   {
     "name": "multilingual-interface-design",
@@ -420,7 +466,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/International/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "rtl"
   },
   {
     "name": "navigation-design",
@@ -429,7 +476,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "nextjs-architecture",
@@ -438,7 +486,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://nextjs.org/docs",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "onboarding-design",
@@ -447,7 +496,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/onboarding/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "page-transitions",
@@ -456,7 +506,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "motion"
   },
   {
     "name": "performance-audit",
@@ -465,7 +516,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/vitals/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "playwright-testing",
@@ -474,7 +526,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://playwright.dev/docs/intro",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "premium-interface-design",
@@ -483,7 +536,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/aesthetic-usability-effect/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "production-readiness",
@@ -492,7 +546,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/learn/performance/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "react-architecture",
@@ -501,7 +556,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://react.dev/learn",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "reduced-motion-accessibility",
@@ -510,7 +566,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "motion"
   },
   {
     "name": "responsive-design",
@@ -519,7 +576,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/learn/design/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "responsive-testing",
@@ -528,7 +586,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://playwright.dev/docs/emulation",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "reusable-component-design",
@@ -537,7 +596,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://storybook.js.org/docs",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "saas-product-design",
@@ -546,7 +606,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/ARIA/apg/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "senior-frontend-engineering",
@@ -555,7 +616,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://web.dev/learn/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "state-management",
@@ -564,7 +626,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://react.dev/learn/managing-state",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "tailwind-engineering",
@@ -573,7 +636,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://tailwindcss.com/docs",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "typescript-best-practices",
@@ -582,7 +646,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.typescriptlang.org/docs/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "engineering"
   },
   {
     "name": "typography-master",
@@ -591,7 +656,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/font",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "ui-quality-audit",
@@ -600,7 +666,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/ten-usability-heuristics/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "ui-ux-research",
@@ -609,7 +676,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/which-ux-research-methods/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "usability-engineering",
@@ -618,7 +686,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/usability-101-introduction-to-usability/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "user-journey-design",
@@ -627,7 +696,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/journey-mapping-101/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "ux"
   },
   {
     "name": "visual-hierarchy",
@@ -636,7 +706,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "visual-identity",
@@ -645,7 +716,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "visual-polish",
@@ -654,7 +726,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://playwright.dev/docs/test-snapshots",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "design"
   },
   {
     "name": "visual-testing",
@@ -663,7 +736,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://playwright.dev/docs/test-snapshots",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "wcag-audit",
@@ -672,7 +746,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://www.w3.org/TR/WCAG22/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "qa"
   },
   {
     "name": "frontend-master-orchestrator",
@@ -681,7 +756,8 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://agentskills.io/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "orchestration"
   },
   {
     "name": "skill-conflict-resolver",
@@ -690,6 +766,7 @@
     "source": "original",
     "status": "CREATED",
     "reference": "https://agentskills.io/",
-    "tests": "STRUCTURAL_VALIDATION_REQUIRED"
+    "tests": "STRUCTURAL_VALIDATION_REQUIRED",
+    "category": "orchestration"
   }
 ]
