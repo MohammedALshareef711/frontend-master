@@ -20,9 +20,11 @@ for (const [name, p] of Object.entries(profiles)) {
   const cwd=resolve(root,p.dir);
   try {
     if (action === "install") {
-      if (existsSync(resolve(cwd,"package-lock.json"))) run(["ci","--ignore-scripts","--no-audit","--no-fund"],cwd);
+      // Work around npm Arborist edgesOut crash for the UI graph only; require peer validation and build afterward.
+      const peerFlags=name==="ui"?["--legacy-peer-deps"]:[];
+      if (existsSync(resolve(cwd,"package-lock.json"))) run(["ci","--ignore-scripts","--no-audit","--no-fund",...peerFlags],cwd);
       else {
-        run(["install","--ignore-scripts","--no-audit","--no-fund"],cwd);
+        run(["install","--ignore-scripts","--no-audit","--no-fund",...peerFlags],cwd);
         const manifestPath=resolve(cwd,"package.json");
         const manifest=JSON.parse(readFileSync(manifestPath,"utf8"));
         const lock=JSON.parse(readFileSync(resolve(cwd,"package-lock.json"),"utf8"));
@@ -32,7 +34,12 @@ for (const [name, p] of Object.entries(profiles)) {
           manifest[group][name]=actual;
         }
         writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+"\n");
-        run(["install","--package-lock-only","--ignore-scripts","--no-audit","--no-fund"],cwd);
+        run(["install","--package-lock-only","--ignore-scripts","--no-audit","--no-fund",...peerFlags],cwd);
+      }
+      if(name==="ui"){
+        const peers=spawnSync(npm,["ls","--all","--json"],{cwd,encoding:"utf8",shell:process.platform==="win32",maxBuffer:16*1024*1024});
+        if(peers.status!==0){console.error(peers.stderr);try{console.error(JSON.parse(peers.stdout).problems)}catch{}throw new Error("UI dependency peer check failed");}
+        console.log("UI dependency tree validation passed");
       }
       console.log("EXACT DIRECT DEPENDENCIES",name,JSON.stringify(JSON.parse(readFileSync(resolve(cwd,"package.json"),"utf8"))));
     } else {

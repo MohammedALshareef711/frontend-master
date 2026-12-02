@@ -11,3 +11,5 @@ Run `node scripts/libraries.mjs install all` from root with Node 22.12+ and npm.
 - mcp: local packages for four MCP servers, plus remote Figma and GitHub configuration.
 
 Run `npm run dev` within each installed UI/data/motion/next profile. These are independent demo apps, not the seven production-grade showcases originally envisioned. Dependencies remain unverified until CI installation succeeds.
+
+UI installation uses a scoped legacy-peer-resolution workaround for the npm internal edgesOut crash observed in CI, followed by mandatory `npm ls --all --json` validation and normal TypeScript build/tests. Any missing or incompatible peer fails the install. Other workspaces retain normal dependency resolution.
