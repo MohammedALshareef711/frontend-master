@@ -1,0 +1,139 @@
+{
+  "ui": {
+    "dir": "packages/ui",
+    "deps": [
+      "react@19",
+      "react-dom@19",
+      "@radix-ui/react-dialog",
+      "@base-ui/react",
+      "react-aria-components",
+      "lucide-react",
+      "@tabler/icons-react",
+      "react-hook-form",
+      "zod",
+      "@hookform/resolvers"
+    ],
+    "dev": [
+      "vite@7",
+      "@vitejs/plugin-react@5",
+      "typescript@5",
+      "@types/react@19",
+      "@types/react-dom@19",
+      "tailwindcss@4",
+      "@tailwindcss/vite@4",
+      "vitest@4",
+      "@testing-library/react",
+      "@testing-library/dom",
+      "jsdom",
+      "storybook",
+      "@storybook/react-vite"
+    ],
+    "scripts": {
+      "dev": "vite --host 127.0.0.1",
+      "build": "tsc --noEmit && vite build",
+      "test": "vitest run",
+      "storybook": "storybook dev -p 6006 --host 127.0.0.1",
+      "build-storybook": "storybook build"
+    }
+  },
+  "data": {
+    "dir": "libraries/data",
+    "deps": [
+      "react@19",
+      "react-dom@19",
+      "recharts",
+      "echarts",
+      "@tanstack/react-table",
+      "@tanstack/react-query"
+    ],
+    "dev": [
+      "vite@7",
+      "@vitejs/plugin-react@5",
+      "typescript@5",
+      "@types/react@19",
+      "@types/react-dom@19"
+    ],
+    "scripts": {
+      "dev": "vite --host 127.0.0.1",
+      "build": "tsc --noEmit && vite build"
+    }
+  },
+  "motion": {
+    "dir": "libraries/motion",
+    "deps": [
+      "react@19",
+      "react-dom@19",
+      "motion",
+      "gsap",
+      "three",
+      "@react-three/fiber@9"
+    ],
+    "dev": [
+      "vite@7",
+      "@vitejs/plugin-react@5",
+      "typescript@5",
+      "@types/react@19",
+      "@types/react-dom@19",
+      "@types/three"
+    ],
+    "scripts": {
+      "dev": "vite --host 127.0.0.1",
+      "build": "tsc --noEmit && vite build"
+    }
+  },
+  "next": {
+    "dir": "libraries/next",
+    "deps": [
+      "next",
+      "react@19",
+      "react-dom@19"
+    ],
+    "dev": [
+      "typescript@5",
+      "@types/node@22",
+      "@types/react@19",
+      "@types/react-dom@19"
+    ],
+    "scripts": {
+      "dev": "next dev --hostname 127.0.0.1",
+      "build": "next build"
+    }
+  },
+  "quality": {
+    "dir": "libraries/quality",
+    "deps": [],
+    "dev": [
+      "eslint",
+      "prettier",
+      "stylelint",
+      "vitest",
+      "@testing-library/react",
+      "@testing-library/dom",
+      "@axe-core/playwright",
+      "@playwright/test",
+      "lighthouse",
+      "react@19",
+      "react-dom@19"
+    ],
+    "scripts": {
+      "test": "node --test smoke.test.mjs",
+      "lint": "eslint smoke.test.mjs",
+      "format:check": "prettier --check smoke.test.mjs",
+      "css:lint": "stylelint sample.css",
+      "audit": "node audit.mjs"
+    }
+  },
+  "mcp": {
+    "dir": "libraries/mcp",
+    "deps": [],
+    "dev": [
+      "@playwright/mcp",
+      "chrome-devtools-mcp",
+      "shadcn",
+      "@upstash/context7-mcp"
+    ],
+    "scripts": {
+      "test": "node verify.mjs"
+    }
+  }
+}

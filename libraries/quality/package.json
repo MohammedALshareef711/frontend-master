@@ -1,0 +1,16 @@
+{
+  "name": "frontend-master-quality",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test smoke.test.mjs",
+    "lint": "eslint smoke.test.mjs",
+    "format:check": "prettier --check smoke.test.mjs",
+    "css:lint": "stylelint sample.css",
+    "audit": "node audit.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

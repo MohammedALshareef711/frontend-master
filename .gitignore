@@ -6,3 +6,9 @@ upstream/
 __pycache__/
 playwright-report/
 test-results/
+dist/
+.next/
+storybook-static/
+reports/screenshots/
+reports/browser-results.json
+.agents/mcp_config.json
