@@ -1,5 +1,5 @@
 import type {Meta,StoryObj} from "@storybook/react-vite";
-import {Button} from "./components";
+import {Button} from "../../../packages/ui/src/primitives/button";
 const meta={title:"Foundations/Button",component:Button,args:{children:"Continue"}} satisfies Meta<typeof Button>;
 export default meta;
 type Story=StoryObj<typeof meta>;

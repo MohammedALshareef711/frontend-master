@@ -25,16 +25,12 @@
       "@testing-library/react",
       "@testing-library/dom",
       "jsdom@27",
-      "storybook@10",
-      "@storybook/react-vite@10",
       "@types/node@22"
     ],
     "scripts": {
       "dev": "vite --host 127.0.0.1",
       "build": "tsc --noEmit && vite build",
-      "test": "vitest run",
-      "storybook": "storybook dev -p 6006 --host 127.0.0.1",
-      "build-storybook": "storybook build"
+      "test": "vitest run"
     }
   },
   "data": {
@@ -135,6 +131,27 @@
     ],
     "scripts": {
       "test": "node verify.mjs"
+    }
+  },
+  "storybook": {
+    "dir": "libraries/storybook",
+    "deps": [
+      "react@19.3.1",
+      "react-dom@19.3.1"
+    ],
+    "dev": [
+      "storybook@10",
+      "@storybook/react-vite@10",
+      "vite@7.3.8",
+      "@vitejs/plugin-react@5.2.0",
+      "typescript@5.9.3",
+      "@types/react@19.3.3",
+      "@types/react-dom@19.3.0",
+      "@types/node@22.20.7"
+    ],
+    "scripts": {
+      "storybook": "storybook dev -p 6006 --host 127.0.0.1",
+      "build": "storybook build"
     }
   }
 }

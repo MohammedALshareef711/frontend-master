@@ -1,6 +1,7 @@
 import React, {useId} from "react";
 import * as Dialog from "@radix-ui/react-dialog";
-export function Button({children,variant="primary",...props}:React.ButtonHTMLAttributes<HTMLButtonElement>&{variant?:"primary"|"secondary"}){return <button className={variant} {...props}>{children}</button>}
+import {Button} from "./primitives/button";
+export {Button} from "./primitives/button";
 export function Field({label,error,...props}:React.InputHTMLAttributes<HTMLInputElement>&{label:string;error?:string}){const id=useId();return <div className="stack"><label htmlFor={id}>{label}</label><input {...props} id={id} aria-invalid={!!error} aria-describedby={error?id+"-error":undefined}/>{error&&<span id={id+"-error"} className="error">{error}</span>}</div>}
 export function Card({title,children}:{title:string;children:React.ReactNode}){return <section><h2>{title}</h2>{children}</section>}
 export function Badge({children}:{children:React.ReactNode}){return <span style={{display:"inline-block",padding:"3px 8px",borderRadius:6,background:"#e0f1ec",color:"#155e63",fontWeight:600}}>{children}</span>}
