@@ -3,21 +3,21 @@
     "playwright": {
       "command": "npx",
       "args": [
-        "@playwright/mcp@latest"
+        "@playwright/mcp@0.0.86"
       ],
       "disabled": true
     },
     "chrome-devtools": {
       "command": "npx",
       "args": [
-        "chrome-devtools-mcp@latest"
+        "chrome-devtools-mcp@1.15.0"
       ],
       "disabled": true
     },
     "shadcn": {
       "command": "npx",
       "args": [
-        "shadcn@latest",
+        "shadcn@4.23.1",
         "mcp"
       ],
       "disabled": true
@@ -25,7 +25,7 @@
     "context7": {
       "command": "npx",
       "args": [
-        "@upstash/context7-mcp"
+        "@upstash/context7-mcp@4.9.2"
       ],
       "disabled": true
     },

@@ -1,0 +1,3 @@
+# Original licensed sample components
+
+Three small upstream source snapshots are included with their original license texts and commit attribution: shadcn Button (MIT), Magic UI Animated Shiny Text (MIT), Tremor Card (Apache-2.0). These are source samples, not complete registries or verified integrations. React Bits license at https://github.com/DavidHDev/react-bits/blob/f6ca0448b525380bf8ee724df0dbe368cf3aaaac/LICENSE.md explicitly forbids redistribution of components themselves, including bundles. Keep it as a per-project installation, never repackage into this toolkit. Animate UI, Aceternity and 21st.dev have source- or component-specific terms; follow official installation after review, no blanket redistribution.

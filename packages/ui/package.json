@@ -12,5 +12,33 @@
   },
   "engines": {
     "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "react": "19",
+    "react-dom": "19",
+    "@radix-ui/react-dialog": "latest",
+    "@base-ui/react": "latest",
+    "react-aria-components": "latest",
+    "lucide-react": "latest",
+    "@tabler/icons-react": "latest",
+    "react-hook-form": "latest",
+    "zod": "latest",
+    "@hookform/resolvers": "latest"
+  },
+  "devDependencies": {
+    "vite": "7",
+    "@vitejs/plugin-react": "5",
+    "typescript": "5",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "tailwindcss": "4",
+    "@tailwindcss/vite": "4",
+    "vitest": "4",
+    "@testing-library/react": "latest",
+    "@testing-library/dom": "latest",
+    "jsdom": "27",
+    "storybook": "10",
+    "@storybook/react-vite": "10",
+    "@types/node": "22"
   }
 }

@@ -1,4 +1,4 @@
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, writeFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
@@ -22,8 +22,17 @@ for (const [name, p] of Object.entries(profiles)) {
     if (action === "install") {
       if (existsSync(resolve(cwd,"package-lock.json"))) run(["ci","--ignore-scripts","--no-audit","--no-fund"],cwd);
       else {
-        if(p.deps.length)run(["install","--save-exact","--ignore-scripts","--no-audit","--no-fund",...p.deps],cwd);
-        if(p.dev.length)run(["install","--save-dev","--save-exact","--ignore-scripts","--no-audit","--no-fund",...p.dev],cwd);
+        run(["install","--ignore-scripts","--no-audit","--no-fund"],cwd);
+        const manifestPath=resolve(cwd,"package.json");
+        const manifest=JSON.parse(readFileSync(manifestPath,"utf8"));
+        const lock=JSON.parse(readFileSync(resolve(cwd,"package-lock.json"),"utf8"));
+        for(const group of ["dependencies","devDependencies"])for(const name of Object.keys(manifest[group]??{})){
+          const actual=lock.packages["node_modules/"+name]?.version;
+          if(!actual)throw new Error("Unresolved direct dependency "+name);
+          manifest[group][name]=actual;
+        }
+        writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+"\n");
+        run(["install","--package-lock-only","--ignore-scripts","--no-audit","--no-fund"],cwd);
       }
       console.log("EXACT DIRECT DEPENDENCIES",name,JSON.stringify(JSON.parse(readFileSync(resolve(cwd,"package.json"),"utf8"))));
     } else {
