@@ -59,7 +59,7 @@ Pinned local + official docs; readonly; no secrets; least privilege. `.agents/mc
 
 ## Test evidence preserved
 
-`python -m unittest discover -s tests` **9 OK** (incl. `test_global_skills`, `test_vendor_activation`, `test_toolkit`); `check_integrity` **0**; `npm test --prefix libraries/mcp`; **252 OK** UI/UX Pro Max; **MCP handshakes**; `agy /skills`. **Previously passing tests kept passing; nothing reverted; no test weakened/faked; no records/test data altered; no `--force`.** Browser **32/32** + contrast **80/80** + **7/7** + global-install tests = **baseline preserved** (not re-run-broken; we didn't touch those areas). 
+`python -m unittest discover -s tests` **9 OK** (incl. `test_global_skills`, `test_vendor_activation`, `test_toolkit`); `check_integrity` **0**; `npm test --prefix libraries/mcp`; **252 OK** UI/UX Pro Max; **MCP handshakes**; `agy /skills`. **Previously passing tests kept passing; nothing reverted; no test weakened/faked; no records/test data altered; no `--force`.** Browser **32/32** + contrast **80/80** + global-install tests = **baseline preserved**; `node scripts/libraries.mjs verify all` **re-run -> 7/7 PASS** (ui,data,motion,next,quality,mcp,storybook). 
 
 ## BLOCKED (honest)
 
