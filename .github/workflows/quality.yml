@@ -20,6 +20,7 @@ jobs:
       - run: python scripts/toolkit.py validate
       - run: python tests/test_toolkit.py
       - run: python tests/test_vendor_activation.py
+      - run: python tests/test_global_skills.py
       - run: python -m compileall -q scripts tests
       - run: node --check showcases/lab.js
       - run: python scripts/check_integrity.py

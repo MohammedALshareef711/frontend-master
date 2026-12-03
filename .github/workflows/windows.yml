@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - 'scripts/libraries.mjs'
+      - 'scripts/global_skills.py'
+      - 'tests/test_global_skills.py'
+      - '.agents/skills/**'
       - 'libraries/quality/**'
       - '.github/workflows/windows.yml'
   workflow_dispatch:
@@ -20,6 +23,10 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python tests/test_global_skills.py
       - name: Simulate Windows CRLF checkout
         shell: pwsh
         run: |
