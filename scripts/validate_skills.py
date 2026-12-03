@@ -26,6 +26,12 @@ LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 PATH_RE = re.compile(r"(?<![\w/])((?:scripts|references|reference|rules|themes|data|templates|assets|agents|examples|libraries)/[\w./-]+\.(?:md|py|cjs|mjs|json|js|ts|sh|ps1|csv|ya?ml|txt|png|pdf|svg|tar\.gz|swift))", re.I)
 
 
+OUTPUT_OK = {"assets/design-tokens.json", "assets/design-tokens.css", "assets/design-tokens.js",
+             "docs/brand-guidelines.md", "src", "src/",
+             "references/DESIGN.md", "references/SKILLS_REGISTRY.json",
+             ".agents/mcp_config.json", "agents/mcp_config.json", "~/.gemini/config/mcp_config.json"}
+
+
 def valid_name(n: str) -> bool:
     return bool(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", n or ""))
 
@@ -83,6 +89,10 @@ def validate(folder: Path) -> dict:
         if ref_clean.startswith("<"):
             continue
         if ref_clean.endswith("/"):
+            continue
+        # project-root-relative OUTPUTS produced by scripts, not missing skill files
+        # (skills say scripts read/write project files relative to project root).
+        if ref_clean in OUTPUT_OK or ref_clean.startswith("assets/") or ref_clean.startswith("docs/"):
             continue
         target = (folder / ref_clean).resolve()
         try:

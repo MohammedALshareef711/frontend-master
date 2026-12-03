@@ -23,7 +23,7 @@ SRC_LICENSE = {
     "impeccable": "Apache-2.0 (upstream repo-root LICENSE + NOTICE.md; skill dir ships no extra license; attribution preserved; bundled self-downloading binary not executed)",
     "vercel-agent-skills": "MIT (upstream README 'License: MIT' + per-skill license: MIT frontmatter; no license file in pinned checkout; attribution preserved)",
     "emil-design-engineering": "MIT (upstream repo-root LICENSE; attribution preserved)",
-    "openai-skills": "Apache-2.0 (LICENSE.txt + NOTICE.txt bundled; see per-skill notes)",
+    "openai-skills": "Apache-2.0 (LICENSE.txt + NOTICE.txt bundled; see per-skill notes; EXCEPT figma-* = Figma Developer Terms Beta not permissive OSS; imagegen/playwright/screenshot/playwright-interactive Apache-2.0)",
 }
 
 OPENAI_PLUGIN = "openai-frontend-app-builder"
@@ -117,6 +117,8 @@ def main():
         name = row["name"]
         src = row["source"]
         lic = SRC_LICENSE[src]
+        if src == "openai-skills" and name.startswith("figma"):
+            lic = "Figma Developer Terms (Beta); not permissive OSS; local use; not redistributed; requires Figma MCP + auth; https://www.figma.com/legal/developer-terms/"
         row["license"] = lic
         row["reviewer"] = REVIEWER
         notes = [COMMON, "license: " + lic]

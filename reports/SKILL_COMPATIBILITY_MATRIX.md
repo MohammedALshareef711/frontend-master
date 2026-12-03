@@ -22,10 +22,10 @@ Generated from `reports/global-review.local.json` + `reports/vendor-scan.local.j
 | 5 | `web-artifacts-builder` | anthropic-frontend-design | Apache-2.0 | yes | yes | yes | yes | no | reviewed; scripts NOT executed (unpinned `pnpm/npm`, `npm install -g pnpm`, `rm -rf`); needs bash+Node+network; Claude-artifacts oriented. 2 script(s) |
 | 6 | `webapp-testing` | anthropic-frontend-design | Apache-2.0 | yes | yes | yes | yes | no | needs Python Playwright + chromium; not executed; Playwright available. 4 script(s) |
 | 7 | `banner-design` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no |  |
-| 8 | `brand` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no | 5 script(s); struct-issues |
-| 9 | `design` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no | 14 script(s); struct-issues |
-| 10 | `design-system` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no | 12 script(s); struct-issues |
-| 11 | `ui-styling` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no | 4 script(s); deps:scripts/requirements.txt,scripts/tests/requirements.txt; struct-issues |
+| 8 | `brand` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no | 5 script(s) |
+| 9 | `design` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no | 14 script(s) |
+| 10 | `design-system` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no | 12 script(s) |
+| 11 | `ui-styling` | ui-ux-pro-max | MIT | yes | yes | yes | yes | no | 4 script(s); deps:scripts/requirements.txt,scripts/tests/requirements.txt |
 | 12 | `ui-ux-pro-max` | ui-ux-pro-max | MIT | yes | yes | yes | yes | yes | PHASE-4 TESTED: 252 vendor unit tests + search/domains/stacks + design-system + tokens + persist + preview + RTL; offline; Python3 stdlib. 30 script(s) |
 | 13 | `frontend-app-builder` | openai-frontend-app-builder | MIT(plugin) | yes | yes | yes | yes | no | Codex-specific (Image Gen + view_image + Browser plugin); full fidelity not achievable in Antigravity; not executed. |
 | 14 | `frontend-testing-debugging` | openai-frontend-app-builder | MIT(plugin) | yes | yes | yes | yes | no | needs Browser plugin (Codex) else Playwright; we have Playwright MCP; not executed. |

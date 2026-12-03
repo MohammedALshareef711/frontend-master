@@ -48,12 +48,12 @@ Current state: external **NOT approved**; `SKIPPED_NAME_COLLISION`. Original sti
 
 Because `global_skills.py` reserves a name once and never overwrites, and `approved_reviews` forbids two variants of one name, both versions can't share a name in the same dir. Options (pick one; nothing executed):
 
-**Option A — namespace alias copy (recommended).** Keep `<name>` = original (+ Anthropic `frontend-design` snapshot). Add a SECOND copy under a clearly-suffixed alias `<name>-<source>`, e.g.:
+**Option A — namespace alias copy. IMPLEMENTED (user-approved).** Keep `<name>` = original (+ Anthropic `frontend-design` snapshot). Add a SECOND copy under a clearly-suffixed alias `<name>-<source>`, e.g.:
 - `frontend-design` (Anthropic, already) + original `frontend-design-master`; alias already effectively present. Add nothing. (No `frontend-design-anthropic` needed.)
 - `data-visualization` (original) + `data-visualization-openai` (copy of OpenAI external; **edit only the COPY's `name:` field**, leave source untouched; preserve `_upstream_notices`, MIT plugin attribution, no license-restricted content pushed).
 - `animation-performance` (original) + `animation-performance-emil` (copy of Emil external; edit copy `name:`, keep MIT + attribution).
 
-Implementation (NOT run; needs your approval; a tiny script would `copytree`, rewrite `name` in the copy's SKILL.md, refuse if target exists, never touch vendor/original). `frontend-master-orchestrator` (§3) already proposes `data-visualization-openai`, `animation-performance-emil`, `frontend-design-anthropic`. Routing prefers original on conflicts; alias available on demand. Re-run `check_integrity`, `agy /skills reload`, tests.
+**Implemented** `scripts/make_alias_skill.py`. Created global `~/.gemini/config/skills/data-visualization-openai` + `animation-performance-emil`; edit ONLY copy `name:` + self-references; vendor + originals untouched; `_upstream_notices` + LICENSE/NOTICE preserved; MIT(plugin)/MIT verified; no license-restricted; `data-visualization-openai` adds `_upstream_notices/LICENSE-NOTICE.txt`. **No extra Anthropic frontend-design copy** (already exists). `agy -p /skills` DISCOVERED both. `frontend-master-orchestrator` updated. **counts: 138 system-owned** (77+1+58+2; +16 pre-existing user = 154 total global). `check_integrity` 0; **9 tests OK**; 7/7. NOT pushed restricted; repo `.agents/skills` stays 77 (not added to SKILLS_REGISTRY to keep tests); alias copies global-local.
 
 **Option B — keep separate, orchestrator routes.** Don't create alias copies; `frontend-master-orchestrator` picks original vs external per task (original RTL/a11y + measurement vs Emil compositor budget vs OpenAI viz breadth vs Anthropic direction). Both remain installed under their real names; for `data-visualization`/`animation-performance` externals aren't installed under same name (collision) so "both" = original + read vendor source read-only. Option A is needed for both under agy discovery.
 

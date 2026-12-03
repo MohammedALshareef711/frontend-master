@@ -21,13 +21,13 @@ Load only what the task needs. Prefer installed, reviewed variants. Discover act
 | Next.js | nextjs-architecture | vercel-react-best-practices, vercel-optimize, frontend-app-builder, vercel-react-view-transitions |
 | shadcn/ui | shadcn-ui, shadcn | ui-styling, design-system, shadcn MCP |
 | animation / motion | motion-design, animate | emil-design-eng, choreograph, micro-interactions, advanced-animations, page-transitions |
-| performance jank / CLS | animation-performance, fix-layout-shift | vercel-react-best-practices, remove-animations, reduced-motion-accessibility |
+| performance jank / CLS | animation-performance + animation-performance-emil, fix-layout-shift | vercel-react-best-practices, remove-animations, reduced-motion-accessibility |
 | reduce motion / a11y motion | reduced-motion-accessibility, remove-animations | motion-design, animation-performance |
 | accessibility | accessibility-engineering, wcag-audit | impeccable(audit/harden), ui-ux-pro-max(ux), accessibility-and-inclusive-visualization |
 | testing / QA | component-testing, browser-testing, playwright-testing | playwright, webapp-testing, frontend-testing-debugging, visual-testing, Playwright MCP, Chrome DevTools MCP |
 | visual regression / screenshots | visual-testing, visual-polish, Chrome DevTools MCP | playwright-testing, screenshot, impeccable(shot) |
 | visual critique | design-critique, ui-quality-audit, impeccable(critique/audit/polish) | visual-polish, review-animations, break-ui |
-| data viz | data-visualization (original) + build-web-data-visualization skills | testing-data-visualizations, accessibility-and-inclusive-visualization, visualization-strategy-and-critique |
+| data viz | data-visualization (original) + data-visualization-openai + build-web-data-visualization skills | testing-data-visualizations, accessibility-and-inclusive-visualization, visualization-strategy-and-critique |
 | animation vocabulary | animation-vocabulary | pick-ui-library |
 | choose UI library | pick-ui-library, shadcn-ui | ui-styling, Context7 |
 | final acceptance | frontend-final-acceptance, production-readiness | ui-quality-audit, wcag-audit, lighthouse-audit, skill-conflict-resolver |

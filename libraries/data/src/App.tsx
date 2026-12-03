@@ -1,6 +1,10 @@
 import React,{useEffect,useRef,useState} from "react";
 import {BarChart,Bar,XAxis,YAxis,Tooltip,ResponsiveContainer} from "recharts";
-import * as echarts from "echarts";
+import * as echarts from "echarts/core";
+import {PieChart} from "echarts/charts";
+import {AriaComponent,TooltipComponent} from "echarts/components";
+import {CanvasRenderer} from "echarts/renderers";
+echarts.use([PieChart,AriaComponent,TooltipComponent,CanvasRenderer]);
 import {QueryClient,QueryClientProvider,useQuery} from "@tanstack/react-query";
 import {useReactTable,getCoreRowModel,getSortedRowModel,flexRender,createColumnHelper,type SortingState} from "@tanstack/react-table";
 const rows=[{name:"Direct",orders:48},{name:"Search",orders:32},{name:"Referral",orders:20}];
