@@ -1,0 +1,34 @@
+﻿## UI Pro Max Search Results
+**Domain:** product | **Query:** saas dashboard
+**Source:** products.csv | **Found:** 3 results
+
+### Result 1
+- **Product Type:** SaaS (General)
+- **Keywords:** app, b2b, cloud, general, saas, software, subscription
+- **Primary Style Recommendation:** Glassmorphism + Flat Design
+- **Secondary Styles:** Soft UI Evolution , Minimalism & Swiss Style
+- **Landing Page Pattern:** Hero + Features + CTA
+- **Dashboard Style (if applicable):** Data-Dense + Real-Time Monitoring
+- **Color Palette Focus:** Trust blue + accent contrast
+- **rtl_level:** partial
+
+### Result 2
+- **Product Type:** Micro SaaS
+- **Keywords:** indie, micro-saas, niche, solo, bootstrap, micro, side-project, solopreneur, small-team, indie-hacker, product-hunt
+- **Primary Style Recommendation:** Flat Design + Vibrant & Block-based
+- **Secondary Styles:** Motion-Driven , Micro-interactions
+- **Landing Page Pattern:** Minimal & Direct + Demo
+- **Dashboard Style (if applicable):** Executive Dashboard
+- **Color Palette Focus:** Vibrant primary + white space
+- **rtl_level:** full
+
+### Result 3
+- **Product Type:** Analytics Dashboard
+- **Keywords:** kpi, metric, funnel, conversion, cohort, retention, segment, attribution, ab-test, dashboard-data, business-intelligence
+- **Primary Style Recommendation:** Data-Dense Dashboard + Heat Map & Heatmap Style
+- **Secondary Styles:** Minimalism & Swiss Style , Dark Mode (OLED)
+- **Landing Page Pattern:** N/A - Analytics focused
+- **Dashboard Style (if applicable):** Drill-Down Analytics + Comparative
+- **Color Palette Focus:** CoolظْHot gradients + neutral grey
+- **rtl_level:** partial
+

@@ -10,7 +10,9 @@
     "chrome-devtools": {
       "command": "npx",
       "args": [
-        "chrome-devtools-mcp@1.15.0"
+        "chrome-devtools-mcp@1.15.0",
+        "--no-usage-statistics",
+        "--no-performance-crux"
       ],
       "disabled": true
     },
@@ -31,11 +33,27 @@
     },
     "figma": {
       "serverUrl": "https://mcp.figma.com/mcp",
-      "disabled": true
+      "disabled": true,
+      "notes": "Requires Figma auth (PAT X-Figma-Token or OAuth); returns 401 without auth; no secret here."
     },
     "github": {
       "serverUrl": "https://api.githubcopilot.com/mcp/readonly",
-      "disabled": true
+      "disabled": true,
+      "notes": "Official readonly GitHub MCP; requires Authorization bearer from env; no token here; readonly."
+    },
+    "github-local": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server"
+      ],
+      "disabled": true,
+      "notes": "Official local GitHub MCP via Docker (pin a tagged image in real use); needs GITHUB_PERSONAL_ACCESS_TOKEN env; no token here; readonly usage recommended."
     }
-  }
+  },
+  "notes": "No credentials. Tokens/keys from environment. Only enable needed servers (least privilege). On Windows wrap npx: {command: cmd, args: [/c, npx, ...]}. Do not overwrite existing configs. Six tools: playwright, chrome-devtools, shadcn, context7, figma, github."
 }

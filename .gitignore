@@ -13,3 +13,5 @@ reports/screenshots/
 reports/browser-results.json
 .agents/mcp_config.json
 reports/global-review.local.json
+
+.playwright-mcp/

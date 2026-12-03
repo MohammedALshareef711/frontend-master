@@ -1,0 +1,37 @@
+﻿## UI Pro Max Search Results
+**Domain:** ux | **Query:** data table accessible
+**Source:** ux-guidelines.csv | **Found:** 3 results
+
+### Result 1
+- **Category:** Responsive
+- **Issue:** Table Handling
+- **Platform:** Web
+- **Description:** Tables can overflow on mobile
+- **Do:** Use horizontal scroll or card layout
+- **Don't:** Wide tables breaking layout
+- **Code Example Good:** overflow-x-auto wrapper
+- **Code Example Bad:** Table overflows viewport
+- **Severity:** Medium
+
+### Result 2
+- **Category:** Accessibility
+- **Issue:** ARIA Labels
+- **Platform:** All
+- **Description:** Interactive elements need accessible names
+- **Do:** Add aria-label for icon-only buttons
+- **Don't:** Icon buttons without labels
+- **Code Example Good:** aria-label='Close menu'
+- **Code Example Bad:** <button><Icon/></button>
+- **Severity:** High
+
+### Result 3
+- **Category:** Data Entry
+- **Issue:** Bulk Actions
+- **Platform:** Web
+- **Description:** Editing one by one is tedious
+- **Do:** Allow multi-select and bulk edit
+- **Don't:** Single row actions only
+- **Code Example Good:** Checkbox column + Action bar
+- **Code Example Bad:** Repeated actions per row
+- **Severity:** Low
+

@@ -1,0 +1,34 @@
+﻿## UI Pro Max Search Results
+**Domain:** landing | **Query:** hero social-proof
+**Source:** landing.csv | **Found:** 3 results
+
+### Result 1
+- **Pattern ID:** hero-testimonials-cta
+- **Pattern Name:** Hero + Testimonials + CTA
+- **Aliases:** Conversion-Optimized + Social Proof|Feature-Rich + Social Proof|Feature-Rich Showcase + Social Proof|Hero-Centric + Social Proof|Minimal & Direct + Social Proof|Social Proof + Conversion|Social Proof + Feature-Rich|Social Proof-Focused|Social Proof-Focused + Conversion|Social Proof-Focused + Feature...
+- **Keywords:** hero, testimonials, social-proof, social-proof-focused, social proof focused, trust, reviews, cta, carousel accessibility, keyboard accessible carousel, pause auto rotation, reduced motion final state
+- **Section Order:** Hero > Problem statement > Solution overview > Testimonials carousel > CTA
+- **Primary CTA Placement:** Hero (sticky) + Post-testimonials
+- **Color Strategy:** Hero: Brand color. Testimonials: Light bg #F5F5F5. Quotes: Italic, muted color #666. CTA: Vibrant
+- **Conversion Optimization:** Social proof before CTA. Use a concise set of verified testimonials with photo, name, and role. CTA after social proof. Provide previous/next and pause controls; stop rotation on focus, hover, and reduced motion; announce slide position. Previous/next buttons and keyboard controls must expose every ...
+
+### Result 2
+- **Pattern ID:** newsletter-content-first
+- **Pattern Name:** Newsletter / Content First
+- **Aliases:** 
+- **Keywords:** newsletter, content, writer, blog, subscribe, minimal & direct, minimal-direct, verified subscriber count, dated social proof
+- **Section Order:** Hero (Value Prop + Form) > Recent Issues/Archives > Social Proof (Subscriber count) > About Author
+- **Primary CTA Placement:** Hero inline form + Sticky header form
+- **Color Strategy:** Minimalist. Paper-like background. Text focus. Accent color for Subscribe.
+- **Conversion Optimization:** Keep the form to the fields actually required and link to a sample issue. Show a subscriber count only when it is current, verified, and dated; otherwise use qualitative social proof.
+
+### Result 3
+- **Pattern ID:** product-review-ratings-focused
+- **Pattern Name:** Product Review/Ratings Focused
+- **Aliases:** 
+- **Keywords:** reviews, ratings, testimonials, social-proof, social-proof-focused, stars
+- **Section Order:** Hero (product + aggregate rating) > Rating breakdown > Individual reviews > Buy/CTA
+- **Primary CTA Placement:** After reviews summary + Buy button alongside reviews
+- **Color Strategy:** Trust colors. Star ratings gold. Verified badge green. Review sentiment colors.
+- **Conversion Optimization:** User-generated content builds trust. Show verified purchases. Filter by rating. Respond to negative reviews.
+

@@ -1,0 +1,46 @@
+﻿## UI Pro Max Stack Guidelines
+**Stack:** html-tailwind | **Query:** badge chip label wraps
+**Source:** stacks/html-tailwind.csv | **Found:** 3 results
+
+### Result 1
+- **Category:** Layout
+- **Guideline:** Compact label layout
+- **Description:** Handle chip and badge text overflow without breaking compact labels or hiding collection values
+- **Do:** Use flex flex-wrap gap-2 for collections; for one label use whitespace-nowrap bounded min-w-0 truncate and shrink-0 controls
+- **Don't:** Clip a fixed-height row let labels wrap inside a pill or let dismiss icons shrink
+- **Code Good:** flex flex-wrap gap-2; label min-w-0 whitespace-nowrap truncate; icon shrink-0
+- **Code Bad:** flex h-8 overflow-hidden
+- **Severity:** High
+- **Docs URL:** https://tailwindcss.com/docs/flex-wrap
+- **Applies To:** html-tailwind 4.3
+- **Status:** active
+- **Verified At:** 2026-08-13
+
+### Result 2
+- **Category:** Buttons
+- **Guideline:** Icon buttons
+- **Description:** Accessible icon-only buttons
+- **Do:** aria-label on icon buttons
+- **Don't:** Icon button without label
+- **Code Good:** <button aria-label='Close'><XIcon/></button>
+- **Code Bad:** <button><XIcon/></button>
+- **Severity:** High
+- **Docs URL:** https://tailwindcss.com/docs/screen-readers
+- **Applies To:** html-tailwind 4.3
+- **Status:** active
+- **Verified At:** 2026-08-13
+
+### Result 3
+- **Category:** Accessibility
+- **Guideline:** Screen reader text
+- **Description:** Provide context for screen readers
+- **Do:** sr-only for hidden labels
+- **Don't:** Missing context for icons
+- **Code Good:** <span class='sr-only'>Close menu</span>
+- **Code Bad:** No label for icon button
+- **Severity:** High
+- **Docs URL:** https://tailwindcss.com/docs/screen-readers
+- **Applies To:** html-tailwind 4.3
+- **Status:** active
+- **Verified At:** 2026-08-13
+

@@ -1,0 +1,135 @@
+﻿{
+  "command": "node",
+  "args": [
+    "C:\\Users\\w3h333\\frontend-master\\libraries\\mcp\\node_modules\\@playwright\\mcp\\cli.js"
+  ],
+  "results": [
+    {
+      "step": "initialize",
+      "ok": true,
+      "serverInfo": {
+        "name": "Playwright",
+        "version": "1.66.0-alpha-2026-11-18"
+      },
+      "protocolVersion": "2024-11-05",
+      "capabilities": [
+        "tools"
+      ]
+    },
+    {
+      "step": "tools/list",
+      "ok": true,
+      "count": 25,
+      "tools": [
+        {
+          "name": "browser_close",
+          "description": "Close the browser and all open tabs."
+        },
+        {
+          "name": "browser_resize",
+          "description": "Resize the browser window"
+        },
+        {
+          "name": "browser_console_messages",
+          "description": "Returns all console messages"
+        },
+        {
+          "name": "browser_handle_dialog",
+          "description": "Handle a dialog"
+        },
+        {
+          "name": "browser_emulate_media",
+          "description": "Emulate CSS media features for the page, for example switch between the light an"
+        },
+        {
+          "name": "browser_evaluate",
+          "description": "Evaluate JavaScript expression on page or element"
+        },
+        {
+          "name": "browser_file_upload",
+          "description": "Upload one or multiple files"
+        },
+        {
+          "name": "browser_drop",
+          "description": "Drop files or MIME-typed data onto an element, as if dragged from outside the pa"
+        },
+        {
+          "name": "browser_find",
+          "description": "Search the accessibility snapshot of the current page for text or a regular expr"
+        },
+        {
+          "name": "browser_fill_form",
+          "description": "Fill multiple form fields"
+        },
+        {
+          "name": "browser_press_key",
+          "description": "Press a key on the keyboard"
+        },
+        {
+          "name": "browser_type",
+          "description": "Type text into editable element"
+        },
+        {
+          "name": "browser_navigate",
+          "description": "Navigate to a URL"
+        },
+        {
+          "name": "browser_navigate_back",
+          "description": "Go back to the previous page in the history"
+        },
+        {
+          "name": "browser_network_requests",
+          "description": "Returns a numbered list of network requests since loading the page. Use browser_"
+        },
+        {
+          "name": "browser_network_request",
+          "description": "Returns full details (headers and body) of a single network request, or a single"
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "description": "Run a Playwright code snippet. Unsafe: executes arbitrary JavaScript in the Play"
+        },
+        {
+          "name": "browser_take_screenshot",
+          "description": "Take a screenshot of the current page. Use browser_snapshot for actions by defau"
+        },
+        {
+          "name": "browser_snapshot",
+          "description": "Capture accessibility snapshot of the current page, this is better than screensh"
+        },
+        {
+          "name": "browser_click",
+          "description": "Perform click on a web page"
+        },
+        {
+          "name": "browser_drag",
+          "description": "Perform drag and drop between two elements"
+        },
+        {
+          "name": "browser_hover",
+          "description": "Hover over element on page"
+        },
+        {
+          "name": "browser_select_option",
+          "description": "Select an option in a dropdown"
+        },
+        {
+          "name": "browser_tabs",
+          "description": "List, create, close, or select a browser tab."
+        },
+        {
+          "name": "browser_wait_for",
+          "description": "Wait for text to appear or disappear or a specified time to pass. When both text"
+        }
+      ]
+    },
+    {
+      "step": "tools/call",
+      "name": "browser_navigate",
+      "ok": true,
+      "isError": false,
+      "error": null,
+      "textPreview": "### Ran Playwright code\n```js\nawait page.goto('about:blank');\n```\n### Page\n- Page URL: about:blank\n### Snapshot\n- [Snapshot](.playwright-mcp\\page-2026-12-03T01-29-44-773Z.yml)"
+    }
+  ]
+}

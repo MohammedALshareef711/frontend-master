@@ -1,0 +1,52 @@
+﻿## UI Pro Max Search Results
+**Domain:** style | **Query:** dashboard
+**Source:** styles.csv | **Found:** 2 results
+
+### Result 1
+- **Style ID:** data-dense-dashboard
+- **Style Category:** Data-Dense Dashboard
+- **Aliases:** Data-Dense
+- **Status:** active
+- **Parent Style ID:** 
+- **Preferred Mode:** auto
+- **Type:** BI/Analytics
+- **Keywords:** Multiple charts/widgets, data tables, KPI cards, minimal padding, grid layout, space-efficient, maximum data visibility
+- **Primary Colors:** Neutral primary (light grey/white #F5F5F5), data colors (blue/green/red), dark text #333333
+- **Effects & Animation:** Hover tooltips, chart zoom on click, row highlighting on hover, smooth filter animations, data loading spinners
+- **Best For:** Business intelligence dashboards, financial analytics, enterprise reporting, operational dashboards, data warehousing
+- **Light Mode ظ£ô:** supported
+- **Dark Mode ظ£ô:** supported
+- **Performance:** cost:low|drivers:none
+- **Accessibility:** risk:low|requires:contrast-text-4.5,keyboard,visible-focus,reduced-motion
+- **Framework Compatibility:** recharts|chartjs|d3
+- **Complexity:** Medium
+- **AI Prompt Keywords:** Design a data-dense dashboard. Use: multiple chart widgets, KPI cards row, data tables with sorting, minimal padding (8-12px), efficient grid layout, filter sidebar, dense but readable typography, maximum information density.
+- **CSS/Technical Keywords:** display: grid, grid-template-columns: repeat(12, 1fr), gap: 8px, padding: 12px, font-size: 12-14px, overflow: auto for tables, compact card design, sticky headers
+- **Implementation Checklist:** ظء Grid layout 12 columns, ظء KPI cards responsive, ظء Tables sortable, ظء Filters functional, ظء Loading states for data, ظء Export functionality
+- **Design System Variables:** --grid-gap: 8px, --card-padding: 12px, --font-size-small: 12px, --table-row-height: 36px, --sidebar-width: 240px, --header-height: 56px
+- **rtl_level:** partial
+
+### Result 2
+- **Style ID:** bento-box-grid
+- **Style Category:** Bento Box Grid
+- **Aliases:** Bento Grids|Masonry Grid
+- **Status:** active
+- **Parent Style ID:** 
+- **Preferred Mode:** auto
+- **Type:** General
+- **Keywords:** Modular cards, asymmetric grid, varied sizes, Apple-style, dashboard tiles, negative space, clean hierarchy, cards
+- **Primary Colors:** Neutral base + brand accent, #FFFFFF, #F5F5F5, brand primary
+- **Effects & Animation:** grid-template with varied spans, rounded-xl (16px), subtle shadows, hover scale (1.02), smooth transitions
+- **Best For:** Dashboards, product pages, portfolios, Apple-style marketing, feature showcases, SaaS
+- **Light Mode ظ£ô:** supported
+- **Dark Mode ظ£ô:** supported
+- **Performance:** cost:low|drivers:none
+- **Accessibility:** risk:low|requires:contrast-text-4.5,keyboard,visible-focus,reduced-motion
+- **Framework Compatibility:** tailwind|css-grid
+- **Complexity:** Low
+- **AI Prompt Keywords:** Design a Bento Box grid layout. Use: modular cards with varied sizes (1x1, 2x1, 2x2), Apple-style aesthetic, rounded corners (16-24px), soft shadows, clean hierarchy, asymmetric grid, neutral backgrounds (#F5F5F7), hover effects.
+- **CSS/Technical Keywords:** display: grid, grid-template-columns: repeat(4, 1fr), grid-auto-rows: 200px, gap: 16px, border-radius: 24px, background: #FFFFFF, box-shadow: 0 4px 6px rgba(0,0,0,0.05)
+- **Implementation Checklist:** ظء Grid responsive (4ظْ2ظْ1 cols), ظء Card spans varied, ظء Rounded corners consistent, ظء Shadows subtle, ظء Content fits cards, ظء Hover scale (1.02)
+- **Design System Variables:** --grid-gap: 16px, --card-radius: 24px, --card-bg: #FFFFFF, --page-bg: #F5F5F7, --shadow: 0 4px 6px rgba(0,0,0,0.05), --hover-scale: 1.02
+- **rtl_level:** full
+

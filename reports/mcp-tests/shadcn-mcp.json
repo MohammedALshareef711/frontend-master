@@ -1,0 +1,57 @@
+﻿{
+  "command": "node",
+  "args": [
+    "C:\\Users\\w3h333\\frontend-master\\libraries\\mcp\\node_modules\\shadcn\\dist\\index.js",
+    "mcp"
+  ],
+  "results": [
+    {
+      "step": "initialize",
+      "ok": true,
+      "serverInfo": {
+        "name": "shadcn",
+        "version": "1.0.0"
+      },
+      "protocolVersion": "2024-11-05",
+      "capabilities": [
+        "logging",
+        "tools"
+      ]
+    },
+    {
+      "step": "tools/list",
+      "ok": true,
+      "count": 7,
+      "tools": [
+        {
+          "name": "get_project_registries",
+          "description": "Get configured registry names from components.json - Returns error if no compone"
+        },
+        {
+          "name": "list_items_in_registries",
+          "description": "List items from registries (requires components.json - use init_project if missi"
+        },
+        {
+          "name": "search_items_in_registries",
+          "description": "Search for components in registries using fuzzy matching (requires components.js"
+        },
+        {
+          "name": "view_items_in_registries",
+          "description": "View detailed information about specific registry items including the name, desc"
+        },
+        {
+          "name": "get_item_examples_from_registries",
+          "description": "Find usage examples and demos with their complete code. Search for patterns like"
+        },
+        {
+          "name": "get_add_command_for_items",
+          "description": "Get the shadcn CLI add command for specific items in a registry. This is useful "
+        },
+        {
+          "name": "get_audit_checklist",
+          "description": "After creating new components or generating new code files, use this tool for a "
+        }
+      ]
+    }
+  ]
+}

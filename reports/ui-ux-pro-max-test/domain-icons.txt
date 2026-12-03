@@ -1,0 +1,40 @@
+﻿## UI Pro Max Search Results
+**Domain:** icons | **Query:** decorative icon aria hidden
+**Source:** icons.csv | **Found:** 3 results
+
+### Result 1
+- **Category:** Guideline
+- **Icon Name:** icon-context-accessibility
+- **Keywords:** decorative icon aria hidden, meaningful icon text alternative, icon button accessible label, accessible name, aria pressed, aria expanded, semantic context, phosphor, heroicons
+- **Library:** Phosphor (primary) + Heroicons (fallback)
+- **Import Code:** import { Question } from '@phosphor-icons/react'; import { QuestionMarkCircleIcon } from '@heroicons/react/24/outline';
+- **Usage:** Prefer the most semantically precise Phosphor icon, even if it is outside this curated subset. Use Heroicons only as a consistent fallback. Keep one visual family per surface. Context is chosen by use: if decorative beside visible text, set aria-hidden="true"; if meaningful without equivalent visibl...
+- **Best For:** Contextual icon semantics, icon accessibility, and library fallback rules
+- **Style:** Outline
+- **Semantic Role:** guideline
+- **Allowed Contexts:** decorative|meaningful|interactive
+
+### Result 2
+- **Category:** Security
+- **Icon Name:** eye-slash
+- **Keywords:** hide invisible password hidden
+- **Library:** Phosphor
+- **Import Code:** import { EyeSlash } from '@phosphor-icons/react'
+- **Usage:** <EyeSlash size={20} weight="regular" />; Context is chosen by use: if decorative beside visible text, set aria-hidden="true"; if meaningful without equivalent visible text, provide a text alternative; if inside an interactive control, give the control an accessible name and expose applicable state (...
+- **Best For:** Hide password
+- **Style:** Outline
+- **Semantic Role:** meaningful
+- **Allowed Contexts:** decorative|meaningful|interactive
+
+### Result 3
+- **Category:** Style Config
+- **Icon Name:** cyberpunk-icon-system
+- **Keywords:** cyberpunk, neon, glow, hud, phosphor, weight regular, accent glow, dark, angular, react native
+- **Library:** Phosphor (react-native)
+- **Import Code:** import { Lightning } from 'phosphor-react-native'
+- **Usage:** <Lightning size={24} weight="regular" color={colors.accent} />; Context is chosen by use: if decorative beside visible text, set aria-hidden="true"; if meaningful without equivalent visible text, provide a text alternative; if inside an interactive control, give the control an accessible name and ex...
+- **Best For:** Cyberpunk Mobile HUD style: weight="regular", color={colors.accent} (#00FF88 Matrix Green). Wrap every icon in a View with shadowColor: colors.accent / shadowOpacity: 0.6 / shadowRadius: 8 to simulate neon glow. Use borderRadius: 0 on wrapper. Avoid rounded icon containers. Always pair icon with dat...
+- **Style:** Outline
+- **Semantic Role:** meaningful
+- **Allowed Contexts:** decorative|meaningful|interactive
+

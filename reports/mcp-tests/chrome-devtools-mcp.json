@@ -1,0 +1,166 @@
+﻿{
+  "command": "node",
+  "args": [
+    "C:\\Users\\w3h333\\frontend-master\\libraries\\mcp\\node_modules\\chrome-devtools-mcp\\out\\Default\\gen\\src\\bin\\chrome-devtools-mcp.js",
+    "--executablePath",
+    "C:\\Users\\w3h333\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
+    "--headless",
+    "--no-usage-statistics",
+    "--no-performance-crux"
+  ],
+  "results": [
+    {
+      "step": "initialize",
+      "ok": true,
+      "serverInfo": {
+        "name": "chrome_devtools",
+        "title": "Chrome DevTools MCP server",
+        "version": "1.15.0"
+      },
+      "protocolVersion": "2024-11-05",
+      "capabilities": [
+        "logging",
+        "tools"
+      ]
+    },
+    {
+      "step": "tools/list",
+      "ok": true,
+      "count": 33,
+      "tools": [
+        {
+          "name": "click",
+          "description": "Clicks on the provided element"
+        },
+        {
+          "name": "close_page",
+          "description": "Closes the page by its index. The last open page cannot be closed."
+        },
+        {
+          "name": "drag",
+          "description": "Drag an element onto another element"
+        },
+        {
+          "name": "emulate",
+          "description": "Emulates various features on the target page. Each call replaces all emulation s"
+        },
+        {
+          "name": "evaluate_script",
+          "description": "Evaluate JavaScript inside the target page. The source can be provided inline or"
+        },
+        {
+          "name": "fill",
+          "description": "Type text into an input, text area or select an option from a <select> element."
+        },
+        {
+          "name": "fill_form",
+          "description": "Fill out multiple form elements (inputs, selects, checkboxes, radios) at once. A"
+        },
+        {
+          "name": "get_console_message",
+          "description": "Gets a console message by its ID. You can get all messages by calling list_conso"
+        },
+        {
+          "name": "get_css_styles",
+          "description": "Retrieve computed styles, matched CSS rules, inline styles (element.style), inhe"
+        },
+        {
+          "name": "get_network_request",
+          "description": "Gets a network request by an optional reqid, if omitted returns the currently se"
+        },
+        {
+          "name": "handle_dialog",
+          "description": "If a browser dialog was opened, use this command to handle it"
+        },
+        {
+          "name": "hover",
+          "description": "Hover over the provided element"
+        },
+        {
+          "name": "lighthouse_audit",
+          "description": "Get Lighthouse scores, failing audits, and the DOM nodes they flag for accessibi"
+        },
+        {
+          "name": "list_console_messages",
+          "description": "List all console messages for the target page since the last navigation."
+        },
+        {
+          "name": "list_network_requests",
+          "description": "Lists the most recent requests for the target page since the last navigation."
+        },
+        {
+          "name": "list_pages",
+          "description": "Get a list of pages open in the browser."
+        },
+        {
+          "name": "navigate_page",
+          "description": "Go to a URL, or back, forward, or reload. Use project URL if not specified other"
+        },
+        {
+          "name": "new_page",
+          "description": "Open a new tab and load a URL. Use project URL if not specified otherwise."
+        },
+        {
+          "name": "performance_analyze_insight",
+          "description": "Provides more detailed information on a specific Performance Insight of an insig"
+        },
+        {
+          "name": "performance_start_trace",
+          "description": "Start a performance trace on the target webpage. Use to find frontend performanc"
+        },
+        {
+          "name": "performance_stop_trace",
+          "description": "Stop the active performance trace recording on the target webpage."
+        },
+        {
+          "name": "press_key",
+          "description": "Press a key or key combination. Use this when other input methods like fill() ca"
+        },
+        {
+          "name": "resize_page",
+          "description": "Requests the specified page dimensions. Chrome may enforce a minimum window size"
+        },
+        {
+          "name": "screencast_start",
+          "description": "Starts recording a screencast (video) of the target page."
+        },
+        {
+          "name": "screencast_stop",
+          "description": "Stops the active screencast recording on the target page."
+        },
+        {
+          "name": "select_page",
+          "description": "Select a page as a context for future tool calls."
+        },
+        {
+          "name": "set_logpoints",
+          "description": "Set the complete set of logpoints of the selected page: logpoints not in the lis"
+        },
+        {
+          "name": "take_heapsnapshot",
+          "description": "Capture a heap snapshot of the target page. Use to analyze the memory distributi"
+        },
+        {
+          "name": "take_screenshot",
+          "description": "Take a screenshot of the page or element."
+        },
+        {
+          "name": "take_snapshot",
+          "description": "Take a text snapshot of the target page based on the a11y tree. The snapshot lis"
+        },
+        {
+          "name": "type_text",
+          "description": "Type text using keyboard into a previously focused input"
+        },
+        {
+          "name": "upload_file",
+          "description": "Upload a file through a provided element."
+        },
+        {
+          "name": "wait_for",
+          "description": "Wait for the specified text to appear on the selected page. By default, hidden t"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+﻿{
+  "command": "node",
+  "args": [
+    "C:\\Users\\w3h333\\frontend-master\\libraries\\mcp\\node_modules\\@upstash\\context7-mcp\\dist\\index.js"
+  ],
+  "results": [
+    {
+      "step": "initialize",
+      "ok": true,
+      "serverInfo": {
+        "name": "Context7",
+        "title": "Context7",
+        "version": "4.9.2",
+        "websiteUrl": "https://context7.com",
+        "description": "Context7 provides up-to-date documentation and code examples for libraries and frameworks.",
+        "icons": [
+          {
+            "src": "https://context7.com/context7-icon-green.svg",
+            "mimeType": "image/svg+xml",
+            "sizes": [
+              "any"
+            ]
+          },
+          {
+            "src": "https://context7.com/context7-icon-green.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ]
+          }
+        ]
+      },
+      "protocolVersion": "2024-11-05",
+      "capabilities": [
+        "tools",
+        "prompts",
+        "resources",
+        "extensions"
+      ]
+    },
+    {
+      "step": "tools/list",
+      "ok": true,
+      "count": 2,
+      "tools": [
+        {
+          "name": "resolve-library-id",
+          "description": "Resolves a package/product name to a Context7-compatible library ID and returns "
+        },
+        {
+          "name": "query-docs",
+          "description": "Retrieves and queries up-to-date documentation and code examples from Context7 f"
+        }
+      ]
+    },
+    {
+      "step": "tools/call",
+      "name": "resolve-library-id",
+      "ok": true,
+      "isError": false,
+      "error": null,
+      "textPreview": "Available Libraries:\n\n- Title: React\n- Context7-compatible library ID: /reactjs/react.dev\n- Description: React.dev is the official documentation website for React, a JavaScript library for building user interfaces, providing guides, API references, and tutorials.\n- Code Snippets: 5030\n- Source Reput"
+    }
+  ]
+}

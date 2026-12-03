@@ -1,0 +1,40 @@
+﻿## UI Pro Max Search Results
+**Domain:** google-fonts | **Query:** sans serif popular variable
+**Source:** google-fonts.csv | **Found:** 3 results
+
+### Result 1
+- **Family:** Space Grotesk
+- **Category:** Sans Serif
+- **Stroke:** Sans Serif
+- **Classifications:** 
+- **Styles:** 300 | 400 | 500 | 600 | 700
+- **Variable Axes:** wght: 300..700
+- **Subsets:** latin | latin-ext | vietnamese
+- **Designers:** Florian Karsten
+- **Popularity Rank:** 67
+- **Google Fonts URL:** https://fonts.google.com/specimen/Space+Grotesk
+
+### Result 2
+- **Family:** Cabin
+- **Category:** Sans Serif
+- **Stroke:** Sans Serif
+- **Classifications:** 
+- **Styles:** 400 | 400i | 500 | 500i | 600 | 600i | 700 | 700i
+- **Variable Axes:** wdth: 75..100 | wght: 400..700
+- **Subsets:** latin | latin-ext | vietnamese
+- **Designers:** Impallari Type | Rodrigo Fuenzalida
+- **Popularity Rank:** 62
+- **Google Fonts URL:** https://fonts.google.com/specimen/Cabin
+
+### Result 3
+- **Family:** Fredoka
+- **Category:** Sans Serif
+- **Stroke:** Sans Serif
+- **Classifications:** 
+- **Styles:** 300 | 400 | 500 | 600 | 700
+- **Variable Axes:** wdth: 75..125 | wght: 300..700
+- **Subsets:** hebrew | latin | latin-ext
+- **Designers:** Milena Brand├ثo | Hafontia
+- **Popularity Rank:** 42
+- **Google Fonts URL:** https://fonts.google.com/specimen/Fredoka
+

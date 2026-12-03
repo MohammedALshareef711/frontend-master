@@ -1,0 +1,20 @@
+﻿{
+  "url": "https://mcp.figma.com/mcp",
+  "hasToken": false,
+  "results": [
+    {
+      "step": "initialize",
+      "httpStatus": 401,
+      "ok": false,
+      "error": null
+    },
+    {
+      "step": "tools/list",
+      "httpStatus": 401,
+      "ok": false,
+      "count": 0,
+      "tools": [],
+      "error": null
+    }
+  ]
+}

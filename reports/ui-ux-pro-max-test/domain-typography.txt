@@ -1,0 +1,40 @@
+﻿## UI Pro Max Search Results
+**Domain:** typography | **Query:** modern minimal
+**Source:** typography.csv | **Found:** 3 results
+
+### Result 1
+- **Font Pairing Name:** Minimal Swiss
+- **Category:** Sans + Sans
+- **Heading Font:** Inter
+- **Body Font:** Inter
+- **Mood/Style Keywords:** minimal, clean, swiss, functional, neutral, professional
+- **Best For:** Dashboards, admin panels, documentation, enterprise apps, design systems
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { sans: ['Inter', 'sans-serif'] }
+- **Notes:** Single font family with weight variations. Ultimate simplicity.
+
+### Result 2
+- **Font Pairing Name:** Neumorphism Mobile (Plus Jakarta Sans + System)
+- **Category:** Geometric Sans (System Fallback)
+- **Heading Font:** Plus Jakarta Sans
+- **Body Font:** Plus Jakarta Sans
+- **Mood/Style Keywords:** neumorphism, soft ui, monochromatic, cool grey, minimal, physical, depth, ceramic, system font, utility
+- **Best For:** Smart home controls, minimal tools, aesthetic dashboards, health monitors, brand showcase pages
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;1,400
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap');
+- **Tailwind Config:** fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }
+- **Notes:** Single-family or System fallback: Plus Jakarta Sans Bold/Medium pairs beautifully with the monochromatic #E0E5EC surface ظ¤ subtle geometry without competing with the depth effect. Heading: 24ظô32px Bold (700), letterSpacing -0.5 for modern premium feel. Body: 16px Medium (500), lineHeight 1.4. Captio...
+
+### Result 3
+- **Font Pairing Name:** Minimalist Portfolio
+- **Category:** Sans + Sans
+- **Heading Font:** Archivo
+- **Body Font:** Space Grotesk
+- **Mood/Style Keywords:** minimal, portfolio, designer, creative, clean, artistic
+- **Best For:** Design portfolios, creative professionals, minimalist brands
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { heading: ['Space Grotesk', 'sans-serif'], body: ['Archivo', 'sans-serif'] }
+- **Notes:** Space Grotesk for distinctive headers. Archivo for clean body.
+
