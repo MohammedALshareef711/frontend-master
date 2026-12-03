@@ -1,7 +1,7 @@
 import { readFileSync, existsSync, writeFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { resolve } from "node:path";
+import { resolve, dirname, delimiter } from "node:path";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const profiles = JSON.parse(readFileSync(resolve(root, "libraries/PROFILES.json"), "utf8"));
 const [action, id = "all"] = process.argv.slice(2);
@@ -9,9 +9,26 @@ if (!["install","verify"].includes(action) || (id !== "all" && !profiles[id])) {
   console.error("Usage: node scripts/libraries.mjs install|verify ui|data|motion|next|quality|mcp|all");
   process.exit(2);
 }
-const npm = process.platform === "win32" ? "npm.cmd" : "npm";
+// Launch npm's JS entrypoint on Windows rather than passing arguments through cmd.exe.
+function npmCommand() {
+  if (process.platform !== "win32") return {command:"npm", prefix:[]};
+  const pathEntries=(process.env.PATH??"").split(delimiter).filter(Boolean);
+  const candidates=[
+    ...(process.env.npm_execpath ? [process.env.npm_execpath] : []),
+    ...[dirname(process.execPath),...pathEntries].map(dir=>resolve(dir,"node_modules","npm","bin","npm-cli.js"))
+  ];
+  const cli=candidates.find(p=>/(?:^|[\\/])npm-cli\.js$/i.test(p)&&existsSync(p));
+  if(!cli)throw new Error("npm-cli.js not found. Install Node.js with npm or ensure npm is on PATH.");
+  return {command:process.execPath,prefix:[cli]};
+}
+function invokeNpm(args,cwd,options={}) {
+  const {command,prefix}=npmCommand();
+  const result=spawnSync(command,[...prefix,...args],{cwd,...options,shell:false});
+  if(result.error)throw result.error;
+  return result;
+}
 function run(args, cwd) {
-  const r = spawnSync(npm, args, {cwd, stdio:"inherit", shell:process.platform==="win32"});
+  const r = invokeNpm(args,cwd,{stdio:"inherit"});
   if (r.status !== 0) throw new Error("npm "+args.join(" ")+" exit "+r.status);
 }
 const results=[];
@@ -37,7 +54,7 @@ for (const [name, p] of Object.entries(profiles)) {
         run(["install","--package-lock-only","--ignore-scripts","--no-audit","--no-fund",...peerFlags],cwd);
       }
       if(name==="ui"){
-        const peers=spawnSync(npm,["ls","--all","--json"],{cwd,encoding:"utf8",shell:process.platform==="win32",maxBuffer:16*1024*1024});
+        const peers=invokeNpm(["ls","--all","--json"],cwd,{encoding:"utf8",maxBuffer:16*1024*1024});
         if(peers.status!==0){console.error(peers.stderr);try{console.error(JSON.parse(peers.stdout).problems)}catch{}throw new Error("UI dependency peer check failed");}
         console.log("UI dependency tree validation passed");
       }

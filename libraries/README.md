@@ -13,3 +13,5 @@ Run `node scripts/libraries.mjs install all` from root with Node 22.12+ and npm.
 Run `npm run dev` within each installed UI/data/motion/next profile. These are independent demo apps, not the seven production-grade showcases originally envisioned. Dependencies remain unverified until CI installation succeeds.
 
 UI installation uses a scoped legacy-peer-resolution workaround for the npm internal edgesOut crash observed in CI, followed by mandatory `npm ls --all --json` validation and normal TypeScript build/tests. Any missing or incompatible peer fails the install. Other workspaces retain normal dependency resolution.
+
+Windows: use a supported Node release for every profile (Node 22.22.2+ within the Node 22 line, or another version supported by all installed packages). The quality workspace accepts LF and CRLF via Prettier's endOfLine:auto. npm is launched directly through npm-cli.js on Windows without a shell. If npm-cli.js is unavailable, ensure the standard Node/npm installation is on PATH.
